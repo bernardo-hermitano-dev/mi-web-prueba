@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mi Página Web</title>
+    <link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+    <header>
+        <h1>Bienvenido a mi página web</h1>
+        <p>Este es mi primer proyecto web con Git y GitHub</p>
+    </header>
+
+    <main>
+        <section>
+            <h2>Sobre mí</h2>
+            <p>Soy un estudiante de desarrollo de software aprendiendo a usar Git y GitHub.</p>
+        </section>
+
+        <section>
+            <h2>Mis habilidades</h2>
+            <ul>
+                <li>HTML</li>
+                <li>CSS</li>
+                <li>Git</li>
+                <li>GitHub</li>
+            </ul>
+        </section>
+
+        <button id="miBoton">Haz clic aquí</button>
+        <p id="mensaje"></p>
+    </main>
+
+    <footer>
+        <p>© 2026 - Mi primer proyecto web</p>
+    </footer>
+
+    <script>
+        // Un pequeño JavaScript para darle interacción
+        document.getElementById('miBoton').addEventListener('click', function() {
+            document.getElementById('mensaje').textContent = '¡Gracias por hacer clic!';
+        });
+    </script>
+</body>
+</html>
